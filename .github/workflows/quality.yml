@@ -1,0 +1,45 @@
+name: Linux Lab Quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Bash syntax
+        run: |
+          bash -n ornekler/dizin-raporu.sh
+          bash -n lablar/oku-sistem.sh
+
+      - name: Run Python unit tests
+        run: python -m unittest discover -s ornekler -p 'test_*.py' -v
+
+      - name: Run Python report smoke test
+        run: |
+          python ornekler/linux_env_report.py --json > /tmp/linux-report.json
+          python -c "import json; d=json.load(open('/tmp/linux-report.json')); assert 'kernel' in d"
+
+      - name: Compile and test C example
+        run: |
+          make -C ornekler clean all
+          ornekler/arg-parse 42
+          if ornekler/arg-parse invalid; then
+            echo "invalid input unexpectedly succeeded" >&2
+            exit 1
+          fi
+          make -C ornekler clean
