@@ -47,6 +47,19 @@ Başlangıç için Debian/Ubuntu tabanlı bir sanal makine uygundur. İkinci bir
 - 11. hafta: modül 12; güvenlik ve geri yükleme.
 - 12. hafta: modül 13–14; bitirme projesi, Git akışı, CI ve teknik rapor.
 
+## İlgili Linux ve sistem depoları
+
+- [Linux Temel Kullanım ve Tarih](https://github.com/eerrgin/Linux-Temel-Kullanim-Tarihi) — tarihçe, dağıtımlar ve Windows/Linux karşılaştırması.
+- [OS-Atlas / Linux](https://github.com/eerrgin/OS-Atlas/tree/main/docs/03-linux) — işletim sistemi mimarisi.
+- [Kodların Derin Analizi / Linux](https://github.com/eerrgin/Kodlarin-Derin-Analizi/blob/main/systems/linux.md) — çekirdek kod ağacı ve mimari.
+- [Linux Scheduler v6.12 vaka analizi](https://github.com/eerrgin/Kodlarin-Derin-Analizi/blob/main/analyses/linux-scheduler-v6.12.md) — sürüm sabitlenmiş gerçek çekirdek kodu incelemesi.
+- [Ergin Süreç Omurgası](https://github.com/eerrgin/ergin-surec-omurgasi) — Linux `/proc` süreç ölçümleri.
+- [Ergin ELF Defteri](https://github.com/eerrgin/ergin-elf-defteri) — salt-okunur ELF başlık incelemesi.
+- [Ergin Bellek Alanı](https://github.com/eerrgin/ergin-bellek-alani) — C bellek ömrü ve hizalama laboratuvarı.
+- [Savunma Anatomisi](https://github.com/eerrgin/ergin-lab-savunma-anatomisi) — savunma odaklı güvenlik ve sistem yönetimi.
+
+Bu bağlantılar ayrı depolardır; her birinin kapsamı, lisansı ve tamamlanma durumu kendi README dosyasında değerlendirilmelidir.
+
 ## İlk oturum
 
 Aşağıdaki komutlar salt okunurdur ve çoğu dağıtımda bulunur:
