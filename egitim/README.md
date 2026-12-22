@@ -45,7 +45,7 @@ Başlangıç için Debian/Ubuntu tabanlı bir sanal makine uygundur. İkinci bir
 - 7–8. hafta: modül 08–09; Bash, Python, C.
 - 9–10. hafta: modül 10–11; hata ayıklama ve izolasyon.
 - 11. hafta: modül 12; güvenlik ve geri yükleme.
-- 12. hafta: modül 13; bitirme projesi, demo ve teknik rapor.
+- 12. hafta: modül 13–14; bitirme projesi, Git akışı, CI ve teknik rapor.
 
 ## İlk oturum
 
