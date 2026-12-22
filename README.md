@@ -1,10 +1,32 @@
 # Ergin Linux Lab
 
-Ergin Kaplan Atölyesi · Sistem mühendisliği çalışma alanı
+Ergin Kaplan Atölyesi · Linux sistem mühendisliği çalışma alanı
 
-Linux Lab, terminal temellerinden sistem yönetimine, güvenli işletime, gözlemlenebilirliğe ve platform mühendisliğine uzanan aşamalı bir laboratuvardır. Hedef, komutları ezberlemekten çok davranışları ölçebilmek ve sonuçları açıklayabilmektir.
+Bu depo, Linux'u günlük masaüstü kullanımından terminalde yazılım geliştirmeye, sistem yönetimine, güvenli işletime ve performans teşhisine kadar uygulamalı biçimde öğretir. Hedef komut ezberi değil; sistemi ölçmek, davranışını açıklamak ve güvenli araçlar geliştirmektir.
 
-## Başlangıç
+## Öğrenme programı
+
+**[Tam Linux Mühendisliği Müfredatı](egitim/README.md)**
+
+14 modüllük program:
+1. Güvenli laboratuvar ve sanal makine
+2. Kabuk, yollar, quoting, pipe ve exit status
+3. Dosya sistemi, inode, kullanıcı/grup, izin ve ACL
+4. grep, sed, awk, düzenli ifadeler ve veri akışları
+5. Süreçler, sinyaller, systemd ve journal
+6. Depolama, mount, dosya sistemleri ve yedek
+7. IP, DNS, route, socket, SSH ve TLS
+8. Paket yöneticileri, imza ve yazılım tedarik zinciri
+9. Güvenilir Bash otomasyonu
+10. Python ve C ile Linux üzerinde program geliştirme
+11. Hata ayıklama, sistem çağrıları ve performans
+12. Namespaces, cgroups, konteyner ve çekirdek kavramları
+13. Güvenlik, yedekleme ve olay müdahalesi
+14. Bitirme projesi: Linux Workstation Engineering Kit
+
+Her modülde açıklama, terminal örneği, alıştırma ve ileri görev bulunur.
+
+## İlk güvenli oturum
 
 ```sh
 git clone https://github.com/eerrgin/ergin-linux-lab.git
@@ -19,24 +41,20 @@ Betik salt-okunur bir genel bakış verir; paket kurmaz, dosya silmez, servis de
 | Yol | İçerik |
 | --- | --- |
 | `index.html` | Görsel rehber ve mühendislik rotası |
+| `egitim/` | 14 modüllük ileri seviye Türkçe Linux müfredatı |
 | `ergin-kaplan-atolye-talimat.md` | Terminal ilk adımlar |
-| `ornekler/` | C ve kabuk örnekleri |
+| `ornekler/` | C, Python ve Bash uygulamaları |
 | `lablar/oku-sistem.sh` | Salt-okunur sistem özeti |
 | `docs/ileri-yol.md` | İleri seviye proje planı |
-| `docs/lisans-ve-kaynak.md` | Lisans, paket ve kaynak kontrol listesi |
-| `BELIRT.md` | Bu depoya ait hak bildirimi |
+| `docs/lisans-ve-kaynak.md` | Paket, kaynak ve lisans kontrol listesi |
+| `CONTENT-LICENSE.md` | Eğitim içeriği ve kod lisanslarının kapsamı |
 
 ## İlerleme ekseni
 
-1. Kabuk, dosya sistemi, yönlendirme ve izinler.
-2. Süreçler, systemd, günlükler, bellek ve disk.
-3. Ağ, DNS, soketler, TLS ve yerel ölçüm.
-4. En az ayrıcalık, imzalı paketler, yedek ve olay müdahalesi.
-5. Sistem çağrıları, namespaces/cgroups, eBPF ve sanal makinede çekirdek çalışmaları.
-6. CI, yeniden üretilebilir derlemeler, SBOM ve sürüm/provenance kaydı.
+Kabuk → dosya sistemi → süreçler → servisler → depolama → ağ → paket güveni → otomasyon → yazılım geliştirme → gözlemlenebilirlik → izolasyon → güvenli işletim → platform mühendisliği.
 
 Linux çekirdeği ile bir dağıtımın bütün bileşenlerinin lisansını tek kabul etme. Üçüncü taraf dosya eklemeden veya dağıtmadan önce kaynak ve lisans koşullarını dosya/paket bazında doğrula.
 
-## Haklar
+## Lisans
 
-Özgün içerik ve örnekler için geçerli bildirim `BELIRT.md` içindedir. Bu depo açık bir yeniden kullanım lisansı vermemektedir; herkese açık olması tek başına yeniden dağıtım izni sağlamaz.
+Özgün eğitim metinleri CC BY 4.0, özgün kaynak kodu ve betikler MIT lisanslıdır. Üçüncü taraf içerikler kapsam dışıdır. Ayrıntı: [CONTENT-LICENSE.md](CONTENT-LICENSE.md), [LICENSE](LICENSE) ve [BELIRT.md](BELIRT.md).
