@@ -35,6 +35,7 @@ Başlangıç için Debian/Ubuntu tabanlı bir sanal makine uygundur. İkinci bir
 | 11 | [İzolasyon ve çekirdek kavramları](11-izolasyon-ve-cekirdek.md) | namespaces, cgroups, syscall, VM |
 | 12 | [Güvenlik, yedek ve olay müdahalesi](12-guvenlik-yedek-olay.md) | least privilege, restore, response |
 | 13 | [Bitirme projesi](13-bitirme-projesi.md) | gerçekçi Linux workstation toolkit |
+| 14 | [Git, Make ve CI](14-git-make-ci.md) | sürüm kontrolü, derleme ve otomatik kalite kapıları |
 
 ## 12 haftalık tempo
 
