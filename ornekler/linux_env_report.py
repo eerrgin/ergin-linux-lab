@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import platform
 import shutil
 from pathlib import Path
@@ -41,7 +42,7 @@ def build_report(target: Path = Path("/")) -> dict[str, Any]:
         "kernel": platform.release(),
         "architecture": platform.machine(),
         "python": platform.python_version(),
-        "cpu_logical_count": __import__("os").cpu_count(),
+        "cpu_logical_count": os.cpu_count(),
         "filesystem_path": str(target),
         "filesystem_bytes": {
             "total": usage.total,
