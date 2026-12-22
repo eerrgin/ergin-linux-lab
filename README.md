@@ -8,7 +8,7 @@ Bu depo, Linux'u günlük masaüstü kullanımından terminalde yazılım geliş
 
 **[Tam Linux Mühendisliği Müfredatı](egitim/README.md)**
 
-14 modüllük program:
+15 modüllük program:
 1. Güvenli laboratuvar ve sanal makine
 2. Kabuk, yollar, quoting, pipe ve exit status
 3. Dosya sistemi, inode, kullanıcı/grup, izin ve ACL
@@ -23,6 +23,7 @@ Bu depo, Linux'u günlük masaüstü kullanımından terminalde yazılım geliş
 12. Namespaces, cgroups, konteyner ve çekirdek kavramları
 13. Güvenlik, yedekleme ve olay müdahalesi
 14. Bitirme projesi: Linux Workstation Engineering Kit
+15. Git, Make ve CI ile sürüm kontrolü ve otomatik kalite kapıları
 
 Her modülde açıklama, terminal örneği, alıştırma ve ileri görev bulunur.
 
@@ -41,7 +42,7 @@ Betik salt-okunur bir genel bakış verir; paket kurmaz, dosya silmez, servis de
 | Yol | İçerik |
 | --- | --- |
 | `index.html` | Görsel rehber ve mühendislik rotası |
-| `egitim/` | 14 modüllük ileri seviye Türkçe Linux müfredatı |
+| `egitim/` | 15 modüllük ileri seviye Türkçe Linux müfredatı |
 | `ergin-kaplan-atolye-talimat.md` | Terminal ilk adımlar |
 | `ornekler/` | C, Python ve Bash uygulamaları |
 | `lablar/oku-sistem.sh` | Salt-okunur sistem özeti |
