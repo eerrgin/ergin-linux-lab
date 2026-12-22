@@ -1,15 +1,12 @@
-# Hak bildirimi
+# Hak ve lisans bildirimi
 
-© 2026 Ergin Kaplan
+© 2026 Ergin Kaplan.
 
-Bu depodaki sayfa, talimat ve örnekler Ergin Kaplan'a aittir.
-Ergin Linux Lab ve Ergin Kaplan Atölyesi adları bu çalışmada Ergin Kaplan tarafından kullanılır.
+Bu depoda özgün olarak hazırlanan:
+- eğitim metinleri, alıştırmalar ve diyagramlar CC BY 4.0;
+- kaynak kodu, kabuk betikleri ve özgün program örnekleri MIT
+lisansı altındadır. Ayrıntı için [CONTENT-LICENSE.md](CONTENT-LICENSE.md) ve [LICENSE](LICENSE) dosyalarına bakın.
 
-- İzinsiz kopyalama yasaktır.
-- Başka bir adla yeniden yayınlamak yasaktır.
-- Ticari dağıtım için Ergin Kaplan'dan yazılı izin gerekir.
-- Dosya başlığındaki Ergin Kaplan, Ergin Linux Lab ve Ergin Kaplan Atölyesi satırları silinemez.
+Bu lisanslar Linux çekirdeğini, dağıtım paketlerini, üçüncü taraf yazılımları, dış belgeleri, logoları, görselleri veya ayrı lisans bildirimi taşıyan dosyaları kapsamaz. Her üçüncü taraf bileşenin kendi lisans ve bildirimleri geçerlidir.
 
-Metin ve örnekler Ergin Kaplan Atölyesi için baştan yazılmıştır.
-Başka bir kılavuzun, kitabın veya dağıtım belgesinin kopyası değildir.
-Açık bir kullanım izni verilmemiştir. Tüm hakları saklıdır.
+Açık lisans, telif hakkının ortadan kalktığı anlamına gelmez. Özgün içerik Ergin Kaplan tarafından hazırlanmıştır; yeniden kullanım ilgili lisansın atıf ve bildirim koşullarına tabidir.
