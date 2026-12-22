@@ -16,7 +16,7 @@ Resmî kaynak: [Linux kernel licensing rules](https://docs.kernel.org/process/li
 6. Kaynak, lisans, doğrulama yöntemi ve sonuç için kısa bir kayıt tut.
 
 ## Bu depo
-Bu depodaki özgün sayfa ve örnekler `BELIRT.md` ile korunur. Açık bir yeniden kullanım lisansı verilmediği için bu projeyi başkalarının kodunu serbestçe yeniden dağıtma izni gibi göstermeyin. Yukarıdaki bağlantılar referans olarak verilmiştir; üçüncü taraf içerikler kopyalanıp bu depoya eklenmemiştir.
+Özgün eğitim metinleri ve diyagramlar CC BY 4.0; özgün kaynak kodu ve betikler MIT lisanslıdır. Kapsam, atıf biçimi ve hariç tutulan materyaller için `CONTENT-LICENSE.md` ve kök `LICENSE` dosyasını okuyun. Yukarıdaki bağlantılar referans içindir; üçüncü taraf içerikler otomatik olarak bu lisanslara dahil değildir.
 
 ## Basit kayıt şablonu
 
